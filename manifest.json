@@ -1,8 +1,8 @@
 {
-  "name": "Azimut desde mi ubicación",
+  "name": "Azimut",
   "short_name": "Azimut",
   "description": "Muestra hasta 3 azimut en el mapa desde tu ubicación",
-  "start_url": "./azimut.html",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
